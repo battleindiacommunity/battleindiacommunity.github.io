@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /$
+Allow: /index.html
+Allow: /privacy.html
+Allow: /terms.html
+Disallow: /assets/
+Disallow: /js/
+Disallow: /css/
+
+Sitemap: https://battleindiacommunity.github.io/sitemap.xml
