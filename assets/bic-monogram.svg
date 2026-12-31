@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BIC Official Shield">
+  <defs>
+    <linearGradient id="bicBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#182236"/>
+      <stop offset="55%" stop-color="#0A0F1A"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="bicGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF29A"/>
+      <stop offset="45%" stop-color="#FFD000"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="bicBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <polygon points="64,6 116,28 116,84 64,122 12,84 12,28" fill="url(#bicBg)" stroke="url(#bicGold)" stroke-width="4"/>
+  <polygon points="64,15 107,33 107,79 64,112 21,79 21,33" fill="none" stroke="url(#bicBlue)" stroke-width="1.8"/>
+  <polygon points="28,28 64,14 100,28 64,21" fill="#EF233C"/>
+  <!-- Crisp spaced B I C -->
+  <path d="M24 46 H43 C48 46 51 48.8 51 53.2 C51 56.2 49.2 58.3 46.2 59.5 C50 60.8 52.2 63.5 52.2 67.4 C52.2 72.5 48.3 76 42.2 76 H24 Z M32 52.2 V57.2 H40.5 C42.4 57.2 43.5 56.2 43.5 54.7 C43.5 53.1 42.4 52.2 40.5 52.2 Z M32 62.5 V69.8 H41.2 C43.4 69.8 44.6 68.6 44.6 66.2 C44.6 63.7 43.4 62.5 41.2 62.5 Z" fill="url(#bicGold)"/>
+  <rect x="59.5" y="46" width="9" height="30" rx="1" fill="#FFFFFF"/>
+  <path d="M99 54.5 C96.8 52 94.1 50.8 90.8 50.8 C85.5 50.8 82.2 54.8 82.2 61 C82.2 67.2 85.5 71.2 90.8 71.2 C94.2 71.2 96.9 69.8 99 67.3 L104.2 71.8 C100.8 75.8 96.2 77.8 90.5 77.8 C80.8 77.8 74.2 71.2 74.2 61 C74.2 50.8 80.8 44.2 90.5 44.2 C96.2 44.2 100.8 46.2 104.2 50.2 Z" fill="url(#bicGold)"/>
+  <polygon points="48,92 64,102 80,92 64,96" fill="#00A8FF"/>
+</svg>
